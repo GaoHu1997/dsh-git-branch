@@ -66,3 +66,4 @@
 - [0047 — 发布正文随仓库提交，发布前校验](0047-release-notes-must-be-committed.md)
 - [0048 — 会话框分支菜单如实显示被工作树占用的本地分支](0048-branch-menu-shows-worktree-held-branches.md)
 - [0049 — 发布 v1.3.1 补丁版本](0049-release-v1.3.1.md)
+- [0050 — 放宽 DSH peer 依赖范围以支持 0.3.0-rc.2](0050-dsh-03-peer-range.md)
